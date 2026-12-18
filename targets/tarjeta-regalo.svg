@@ -1,51 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
-  <defs>
-    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
-      <stop offset="0%" stop-color="#14532d" />
-      <stop offset="100%" stop-color="#052e16" />
-    </radialGradient>
-  </defs>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
 
-  <rect width="800" height="800" fill="url(#bg)" />
-
-  <!-- High-contrast geometric border for reliable MindAR feature tracking -->
-  <rect x="28" y="28" width="744" height="744" rx="28" fill="none" stroke="#facc15" stroke-width="10" stroke-dasharray="28 14" />
-  <rect x="54" y="54" width="692" height="692" rx="18" fill="none" stroke="#ef4444" stroke-width="6" />
-
-  <!-- Corner markers (high contrast asymmetry for orientation) -->
-  <g fill="#fef08a">
-    <polygon points="95,80 110,120 150,120 118,144 130,184 95,160 60,184 72,144 40,120 80,120" />
-    <circle cx="700" cy="120" r="36" fill="#dc2626" stroke="#fef08a" stroke-width="8" />
-    <rect x="75" y="655" width="74" height="74" rx="12" transform="rotate(15 112 692)" fill="#dc2626" stroke="#fef08a" stroke-width="8" />
-    <polygon points="700,640 742,724 658,724" fill="#22c55e" stroke="#fef08a" stroke-width="8" />
+<svg
+   width="800"
+   height="800"
+   viewBox="0 0 211.66666 211.66667"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="AR_filtro.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#f5fbe6"
+     bordercolor="#000000"
+     borderopacity="0.3"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.6284"
+     inkscape:cx="486.15532"
+     inkscape:cy="484.56397"
+     inkscape:document-units="mm"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     inkscape:export-bgcolor="#f5fbe6ff" />
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <rect
+     style="fill:#f5fbe6;fill-opacity:1;stroke:none;stroke-width:3;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+     id="rect8"
+     width="211.66666"
+     height="211.66666"
+     x="0"
+     y="0" />
+  <g
+     id="g4"
+     transform="matrix(0.61924828,0,0,0.61924828,41.672428,37.317912)">
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#ffd171;stroke-width:2.916;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path4"
+       cx="95.659653"
+       cy="50.752922"
+       rx="6.9078679"
+       ry="12.383451" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#ffd171;stroke-width:3.24784;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path4-4"
+       cx="110.71841"
+       cy="50.752922"
+       rx="7.1885295"
+       ry="12.217529" />
+    <rect
+       style="fill:#233d4d;fill-opacity:1;stroke:#ffd171;stroke-width:3.95311;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect1"
+       width="113.85682"
+       height="105.30419"
+       x="46.700062"
+       y="61.812477"
+       ry="5.2630358" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke:#ffd171;stroke-width:0.857348;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect2"
+       width="130.03413"
+       height="18.799557"
+       x="38.593887"
+       y="52.869591" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#ffd171;stroke-width:7.77145;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       d="M 103.60734,167.61667 V 52.869591"
+       id="path2" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#ffd171;stroke-width:12;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       d="M 46.700061,118.73408 H 160.55688"
+       id="path3" />
   </g>
-
-  <!-- Asymmetric snowflakes & stars -->
-  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
-    <path d="M220 150 L220 210 M190 180 L250 180 M199 159 L241 201 M241 159 L199 201" />
-    <path d="M580 170 L580 230 M550 200 L610 200 M559 179 L601 221 M601 179 L559 221" />
-    <path d="M160 400 L160 460 M130 430 L190 430 M139 409 L181 451 M181 409 L139 451" />
-    <path d="M645 370 L645 430 M615 400 L675 400 M624 379 L666 421 M666 379 L624 421" />
-    <path d="M250 610 L250 658 M226 634 L274 634 M233 617 L267 651 M267 617 L233 651" />
-    <path d="M555 595 L555 643 M531 619 L579 619 M538 602 L572 636 M572 602 L538 636" />
-  </g>
-
-  <!-- Center Gift Illustration -->
-  <g transform="translate(250, 235)">
-    <rect x="20" y="90" width="260" height="220" rx="14" fill="#dc2626" stroke="#fef08a" stroke-width="6" />
-    <rect x="0" y="55" width="300" height="54" rx="10" fill="#b91c1c" stroke="#fef08a" stroke-width="6" />
-    <rect x="125" y="55" width="50" height="255" fill="#facc15" />
-    <rect x="20" y="175" width="260" height="44" fill="#facc15" />
-    <ellipse cx="105" cy="34" rx="52" ry="26" transform="rotate(-18 105 34)" fill="none" stroke="#facc15" stroke-width="18" />
-    <ellipse cx="195" cy="34" rx="52" ry="26" transform="rotate(18 195 34)" fill="none" stroke="#facc15" stroke-width="18" />
-    <circle cx="150" cy="52" r="22" fill="#fde047" />
-  </g>
-
-  <!-- Festive Text -->
-  <text x="400" y="645" text-anchor="middle" fill="#fef08a" font-family="Georgia, serif" font-size="44" font-weight="bold" letter-spacing="3">
-    FELIZ NAVIDAD
-  </text>
-  <text x="400" y="695" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, sans-serif" font-size="24" font-weight="600" letter-spacing="2">
-    ESCANEA PARA VER TU REGALO AR
-  </text>
+  <rect
+     style="fill:none;fill-opacity:1;stroke:#ffc115;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:8, 2;stroke-opacity:1;paint-order:markers fill stroke;stroke-dashoffset:0"
+     id="rect4"
+     width="191.99554"
+     height="202.52162"
+     x="9.8355608"
+     y="4.5725226" />
+  <rect
+     style="fill:none;fill-opacity:1;stroke:#8a5e4d;stroke-width:3;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+     id="rect5"
+     width="174.46524"
+     height="181.01512"
+     x="19.351948"
+     y="16.077002" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.87778px;font-family:'Noto Serif Lao';-inkscape-font-specification:'Noto Serif Lao Bold';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-orientation:upright;text-anchor:middle;fill:#fe7f2d;fill-opacity:1;stroke:none;stroke-width:3;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+     x="107.24302"
+     y="172.3812"
+     id="text7"><tspan
+       sodipodi:role="line"
+       id="tspan7"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.87778px;font-family:'Oleo Script';-inkscape-font-specification:'Oleo Script Bold';fill:#fe7f2d;fill-opacity:1;stroke-width:3"
+       x="107.24302"
+       y="172.3812">¡Feliz navidad!</tspan><tspan
+       sodipodi:role="line"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.87778px;font-family:'Oleo Script';-inkscape-font-specification:'Oleo Script Bold';fill:#fe7f2d;fill-opacity:1;stroke-width:3"
+       x="107.24302"
+       y="184.89655"
+       id="tspan8">Escanea para ver tu regalo!</tspan></text>
 </svg>
